@@ -20,3 +20,29 @@ materia donde se enseña sistemas de numeración, circuitos lógicos, programaci
 
  **Arquitectura de Computadoras**:  
 materia donde se sigue enseñando Assembler utilizando el ide MSX88 Y WINMIPS64
+
+## 2 AÑO
+
+**Introducción a Base de Datos o (fod y dbd)**:  
+materia donde se enseña 
+
+     - La información necesaria de almacenamiento , inserciones,  búsquedas , bajas físicas y lógicas mediante el uso de archivos(en Pascal), luego 
+       utilizando arboles B, B+ y por ultimo la técnica de Hashing
+
+     - Como diseñar una base datos desde cero, aplicando conceptos básicos y diseñando en un diagrama entidad relacion(DER) es decir, empezando desde el 
+       modelo relacional después al modelo lógico y por ultimo el modelo físico que serian las tablas.
+
+     - También nos enseñan a realizar consultas en algebra relacional y SQL, partiendo desde las tablas, es decir, el modelo fisico.
+
+**Programación orientada a objetos 1**:  
+materia donde se enseña la programación orientada a objetos utilizando el lenguaje smalltak y en estos ultimos años se esta utilizando java, aplicando los conceptos básicos e importantes que son: "ENCAPSULAMIENTO , ABSTRACCION , HERENCIA , POLIMORFISMO, OBJETO, CLASE" y diseñando los objetos en diagrama de clases utilizando UML.
+
+**Seminarios de lenguajes(hay varias seminarios como los de C, python, javascript, php, Android)**:  
+    
+     - Seminario de PHP: En este seminario te enseñan  y tiene como objetivo crear una pagina web desde cero utilizando html, css, javascript, bootstrap(opcional), php, phpmyadmin(para levantar una bd y mostrar la informacion de la bd en la pagina a realizar), uso de programacion orientada a objetos, excepciones y uso de  cookies.
+  
+     - Seminario de Android: En este seminario se enseñan y tiene como objetivo la creación de un juego utilizando Android studio.
+
+**Ingeniería de software 1**:
+
+**Introducción a sistema operativos**:
